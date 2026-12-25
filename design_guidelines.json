@@ -1,0 +1,382 @@
+{
+  "theme": "dark",
+  "project_name": "QA Mitra",
+  "tagline": "From Requirements to Automated Testing – AI Agents Working Together",
+  "app_archetype": "THE PERFORMANCE PRO & SWISS TECH (High Precision Multi-Agent Studio)",
+  "colors": {
+    "surfaces": [
+      {
+        "name": "page",
+        "kind": "solid",
+        "bg": "#0B0F19",
+        "on_bg": "#F1F5F9",
+        "on_bg_muted": "#94A3B8"
+      },
+      {
+        "name": "sidebar",
+        "kind": "solid",
+        "bg": "#070A12",
+        "on_bg": "#F8FAFC",
+        "on_bg_muted": "#64748B"
+      },
+      {
+        "name": "panel",
+        "kind": "solid",
+        "bg": "#111827",
+        "on_bg": "#F1F5F9",
+        "on_bg_muted": "#94A3B8"
+      },
+      {
+        "name": "card",
+        "kind": "solid",
+        "bg": "#161F33",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#94A3B8"
+      },
+      {
+        "name": "pipeline_node_active",
+        "kind": "solid",
+        "bg": "#0D233A",
+        "on_bg": "#38BDF8",
+        "on_bg_muted": "#BAE6FD"
+      },
+      {
+        "name": "pipeline_node_completed",
+        "kind": "solid",
+        "bg": "#06281E",
+        "on_bg": "#34D399",
+        "on_bg_muted": "#A7F3D0"
+      },
+      {
+        "name": "pipeline_node_waiting",
+        "kind": "solid",
+        "bg": "#2E1A05",
+        "on_bg": "#FBBF24",
+        "on_bg_muted": "#FDE68A"
+      },
+      {
+        "name": "pipeline_node_failed",
+        "kind": "solid",
+        "bg": "#2D0D14",
+        "on_bg": "#F87171",
+        "on_bg_muted": "#FECACA"
+      },
+      {
+        "name": "code_viewer",
+        "kind": "solid",
+        "bg": "#050811",
+        "on_bg": "#E2E8F0",
+        "on_bg_muted": "#64748B"
+      },
+      {
+        "name": "diff_removed",
+        "kind": "solid",
+        "bg": "#3B1219",
+        "on_bg": "#FCA5A5",
+        "on_bg_muted": "#F87171"
+      },
+      {
+        "name": "diff_added",
+        "kind": "solid",
+        "bg": "#083321",
+        "on_bg": "#86EFAC",
+        "on_bg_muted": "#4ADE80"
+      },
+      {
+        "name": "badge_success",
+        "kind": "solid",
+        "bg": "#064E3B",
+        "on_bg": "#6EE7B7",
+        "on_bg_muted": "#A7F3D0"
+      },
+      {
+        "name": "badge_warning",
+        "kind": "solid",
+        "bg": "#78350F",
+        "on_bg": "#FDE68A",
+        "on_bg_muted": "#FDE047"
+      },
+      {
+        "name": "badge_danger",
+        "kind": "solid",
+        "bg": "#7F1D1D",
+        "on_bg": "#FECACA",
+        "on_bg_muted": "#FCA5A5"
+      },
+      {
+        "name": "badge_info",
+        "kind": "solid",
+        "bg": "#0C4A6E",
+        "on_bg": "#BAE6FD",
+        "on_bg_muted": "#7DD3FC"
+      }
+    ],
+    "accent": "#0284C7",
+    "on_accent": "#FFFFFF",
+    "brand_gradient_border": "linear-gradient(135deg, rgba(56,189,248,0.4), rgba(99,102,241,0.2), rgba(16,185,129,0.3))",
+    "agent_status_colors": {
+      "pending": "#64748B",
+      "in_progress": "#38BDF8",
+      "completed": "#10B981",
+      "failed": "#EF4444",
+      "waiting_for_approval": "#F59E0B"
+    }
+  },
+  "typography": {
+    "font_family_heading": "'Sora Variable', sans-serif",
+    "font_family_body": "'Geist Variable', sans-serif",
+    "font_family_mono": "'JetBrains Mono Variable', monospace",
+    "css_font_import": "@import \"@fontsource-variable/sora\";\n@import \"@fontsource-variable/geist\";\n@import \"@fontsource-variable/jetbrains-mono\";",
+    "scale_px": {
+      "display": 48,
+      "h1": 36,
+      "h2": 28,
+      "h3": 20,
+      "body": 16,
+      "caption": 14
+    }
+  },
+  "entry_surfaces": {
+    "/": "dark command-center dashboard — left sticky navigation sidebar with project switcher, top status strip, main 12-agent glowing pipeline canvas, KPI bento grid, and pending human approvals drawer"
+  },
+  "visual_enhancers": {
+    "borders": "1px solid rgba(255, 255, 255, 0.08)",
+    "glow_active_agent": "0 0 20px rgba(56, 189, 248, 0.25)",
+    "glow_warning_agent": "0 0 20px rgba(245, 158, 11, 0.25)",
+    "subtle_grid_bg": "radial-gradient(circle at 50% 0%, rgba(14, 165, 233, 0.08) 0%, transparent 60%)",
+    "code_editor_style": "Monaco-inspired dark styling with JetBrains Mono font, line numbers, syntax tokens (keywords in #38BDF8, strings in #86EFAC, functions in #FDE047, types in #C084FC), and copy-to-clipboard pill"
+  },
+  "agents_specification": [
+    {
+      "id": "agent-1",
+      "name": "Repository Discovery",
+      "role": "Scans Git repos, frameworks, routes, UI components, and API specs",
+      "icon": "FolderGit2",
+      "step_number": 1
+    },
+    {
+      "id": "agent-2",
+      "name": "Requirement Analysis",
+      "role": "Parses user stories, PRDs, acceptance criteria, and extracts testable entities",
+      "icon": "FileSearch",
+      "step_number": 2
+    },
+    {
+      "id": "agent-3",
+      "name": "Test Planning",
+      "role": "Generates test strategy, scope, environment requirements, and test suites",
+      "icon": "CalendarCheck2",
+      "step_number": 3
+    },
+    {
+      "id": "agent-4",
+      "name": "Test Scenario",
+      "role": "Creates end-to-end BDD / Gherkin flow scenarios and user journeys",
+      "icon": "Workflow",
+      "step_number": 4
+    },
+    {
+      "id": "agent-5",
+      "name": "Test Case Generation",
+      "role": "Outputs detailed test steps, prerequisites, positive/negative assertions",
+      "icon": "ListChecks",
+      "step_number": 5
+    },
+    {
+      "id": "agent-6",
+      "name": "Coverage Analysis",
+      "role": "Calculates requirement, scenario, branch, risk, and regression coverage with gap detection",
+      "icon": "PieChart",
+      "step_number": 6
+    },
+    {
+      "id": "agent-7",
+      "name": "Playwright Automation",
+      "role": "Synthesizes Page Object Model (POM) TypeScript Playwright scripts with locators",
+      "icon": "Code2",
+      "step_number": 7
+    },
+    {
+      "id": "agent-8",
+      "name": "Test Execution",
+      "role": "Runs automated suites across Chromium, Firefox, WebKit with video/trace capture",
+      "icon": "PlayCircle",
+      "step_number": 8
+    },
+    {
+      "id": "agent-9",
+      "name": "Failure Analysis",
+      "role": "Diagnoses root-causes, stack traces, selector drift, and flaky behaviors",
+      "icon": "AlertTriangle",
+      "step_number": 9
+    },
+    {
+      "id": "agent-10",
+      "name": "Auto Fix",
+      "role": "Generates verified locator & logic patches with before/after diff viewer",
+      "icon": "Wrench",
+      "step_number": 10
+    },
+    {
+      "id": "agent-11",
+      "name": "Human Approval & Validation",
+      "role": "Enforces gatekeeper human review with approve, reject, or request modification comments",
+      "icon": "ShieldCheck",
+      "step_number": 11
+    },
+    {
+      "id": "agent-12",
+      "name": "Reporting & Export",
+      "role": "Assembles executive summaries, test metrics, and exports HTML, PDF, Excel reports",
+      "icon": "FileBarChart",
+      "step_number": 12
+    }
+  ],
+  "navigation_menu": [
+    {
+      "id": "dashboard",
+      "label": "Dashboard",
+      "icon": "LayoutDashboard",
+      "path": "/"
+    },
+    {
+      "id": "connect-repo",
+      "label": "Connect Repository",
+      "icon": "GitBranch",
+      "path": "/repo"
+    },
+    {
+      "id": "requirements",
+      "label": "Requirements",
+      "icon": "FileText",
+      "path": "/requirements"
+    },
+    {
+      "id": "test-planning",
+      "label": "Test Planning",
+      "icon": "ClipboardList",
+      "path": "/planning"
+    },
+    {
+      "id": "test-cases",
+      "label": "Test Cases",
+      "icon": "CheckSquare",
+      "path": "/test-cases"
+    },
+    {
+      "id": "automation",
+      "label": "Automation (POM)",
+      "icon": "Terminal",
+      "path": "/automation"
+    },
+    {
+      "id": "execution-results",
+      "label": "Execution Results",
+      "icon": "Activity",
+      "path": "/execution"
+    },
+    {
+      "id": "ai-analysis",
+      "label": "AI Analysis & Auto Fix",
+      "icon": "Sparkles",
+      "path": "/ai-analysis"
+    },
+    {
+      "id": "reports",
+      "label": "Reports",
+      "icon": "BarChart3",
+      "path": "/reports"
+    },
+    {
+      "id": "settings",
+      "label": "Settings",
+      "icon": "Settings",
+      "path": "/settings"
+    }
+  ],
+  "coverage_metrics_structure": [
+    {
+      "key": "requirement",
+      "label": "Requirement Coverage",
+      "value": "94.2%",
+      "status": "Healthy",
+      "color": "#10B981"
+    },
+    {
+      "key": "scenario",
+      "label": "Scenario Coverage",
+      "value": "89.5%",
+      "status": "Healthy",
+      "color": "#10B981"
+    },
+    {
+      "key": "test_case",
+      "label": "Test Case Coverage",
+      "value": "91.0%",
+      "status": "Healthy",
+      "color": "#10B981"
+    },
+    {
+      "key": "automation",
+      "label": "Automation Coverage",
+      "value": "84.3%",
+      "status": "Attention",
+      "color": "#38BDF8"
+    },
+    {
+      "key": "statement",
+      "label": "Statement Coverage",
+      "value": "78.4%",
+      "status": "Attention",
+      "color": "#38BDF8"
+    },
+    {
+      "key": "branch",
+      "label": "Branch Coverage",
+      "value": "69.1%",
+      "status": "Gap Detected",
+      "color": "#F59E0B"
+    },
+    {
+      "key": "risk",
+      "label": "Risk-based Coverage",
+      "value": "96.0%",
+      "status": "Healthy",
+      "color": "#10B981"
+    },
+    {
+      "key": "regression",
+      "label": "Regression Coverage",
+      "value": "Not Measured",
+      "status": "not_measured",
+      "color": "#64748B"
+    }
+  ],
+  "instructions_to_main_agent": [
+    "1. Keep all views in a unified professional Dark Navy palette (#0B0F19 background, #070A12 sidebar, #111827 panels, #161F33 cards).",
+    "2. Implement the visual multi-agent workflow pipeline at the top/center of the dashboard with glowing step connectors, live status badges (Pending, In Progress, Completed, Failed, Waiting for Approval), and a 'Run Entire Pipeline' trigger.",
+    "3. Clicking any agent in the pipeline or navigation menu opens its focused workspace with full drill-down data and interactive capabilities.",
+    "4. For Human Approval Gate (Agent 11 / Approvals), provide a clear action bar with 'Approve & Continue', 'Reject', and 'Request Modifications' with comments modal and audit log entry.",
+    "5. For Playwright Automation, build a split-pane File Explorer (e.g. `pages/LoginPage.ts`, `pages/CheckoutPage.ts`, `tests/e2e-checkout.spec.ts`) + Monaco-style syntax-highlighted code viewer with TypeScript type annotations and copy button.",
+    "6. For Failure Analysis & Auto Fix, build an interactive side-by-side or unified Git-style diff viewer comparing the failing Playwright code with the proposed AI fix, root-cause diagnosis, and a 1-click 'Apply Auto-Fix & Re-run' button.",
+    "7. Include sample data loader buttons on the Requirements and Repository pages (e.g. 'Load E-Commerce Sample Project', 'Load Banking SaaS Sample') so freshers can test the entire 12-agent loop in 1 click.",
+    "8. Ensure all interactive buttons, inputs, tabs, approval actions, and report downloads have explicit `data-testid` attributes (e.g., `data-testid='approve-agent-button'`, `data-testid='download-pdf-report'`, `data-testid='run-pipeline-button'`).",
+    "9. Implement Reports view with live Preview and direct download triggers for HTML report, PDF export, and Excel (.xlsx) summary.",
+    "10. Make sure charts use `recharts` with responsive containers, dark tooltips, and custom legend formatting."
+  ],
+  "data_testid_conventions": {
+    "run_pipeline": "data-testid='run-full-pipeline-btn'",
+    "agent_node": "data-testid='agent-node-${agentId}'",
+    "nav_item": "data-testid='nav-item-${menuId}'",
+    "project_selector": "data-testid='project-selector-dropdown'",
+    "approve_button": "data-testid='approval-approve-btn'",
+    "reject_button": "data-testid='approval-reject-btn'",
+    "modify_button": "data-testid='approval-modify-btn'",
+    "diff_apply_fix": "data-testid='apply-auto-fix-btn'",
+    "code_copy_button": "data-testid='code-copy-btn'",
+    "sample_data_loader": "data-testid='load-sample-data-btn'",
+    "export_pdf": "data-testid='export-pdf-report-btn'",
+    "export_excel": "data-testid='export-excel-report-btn'",
+    "export_html": "data-testid='export-html-report-btn'"
+  }
+}
